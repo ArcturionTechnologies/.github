@@ -1,10 +1,39 @@
 # Arcturion Technologies
 
-**Open-source software and AI engineering: knowledge-graph memory, multi-agent architecture, model routing, evaluation and native macOS tooling.**
+**Field manuals, builder's kits and open-source tools for people who work with AI agents.**
 
-Arcturion Technologies publishes the engineering behind a multi-agent working system: a local knowledge graph that gives agents source-linked context, a file-first architecture for organizing many agents, and a set of tools for evaluating agent behavior, governing decisions and keeping shared instructions consistent. The project repositories below are public and MIT-licensed, and each ships with a CI workflow. Requirements, architecture and review are human-directed; implementation is AI-assisted.
+<p>
+<a href="https://arcturiontech.gumroad.com"><img src="https://img.shields.io/badge/Shop-arcturiontech.gumroad.com-A8C0CC?style=flat-square&labelColor=1B1F23" alt="Shop on Gumroad"></a>
+<a href="https://github.com/Robert-ArcturionTech"><img src="https://img.shields.io/badge/Founder-Robert%20Lingoes-3E4850?style=flat-square&labelColor=1B1F23" alt="Founder: Robert Lingoes"></a>
+</p>
 
-## Knowledge and memory engineering
+Everything here comes out of a working multi-agent system that is in daily use: a knowledge graph that gives agents source-linked context, a file-first architecture for organizing many agents, a shared work-ticket queue, and tools that check agent behavior and keep instructions consistent. Requirements, architecture and review are human-directed; implementation is AI-assisted.
+
+## 🛒 In the store
+
+| Product | What it is | Price |
+| :-- | :-- | :-- |
+| [Agent Readiness Sampler](https://arcturiontech.gumroad.com/l/agent-readiness-sampler) | Compare two answers to one brief and catch the weak one. Start here. | Free / pay what you want |
+| [The Arcturion Agentic Ecosystem](https://arcturiontech.gumroad.com/l/the-arcturion-agentic-ecosystem) | Field manual: follow one assignment from the owner's brief to the finished work. | $11 |
+| [Structure of an Agentic Folder](https://arcturiontech.gumroad.com/l/structure-of-an-agentic-folder) | Field manual: build a department folder another session can pick up. | $11 |
+| [AI Agent Evaluation Starter Kit](https://arcturiontech.gumroad.com/l/ai-agent-evaluation-starter-kit) | Find the check an answer failed and record it. | $39 |
+
+## 🔜 Coming to the store
+
+Built and tested; store listings are being finished. Each link goes to the product's showcase page.
+
+| Product | What it is |
+| :-- | :-- |
+| [The Arcturion Brain](https://github.com/ArcturionTechnologies/the-arcturion-brain) | A governed memory for AI agents: typed knowledge graph, write validator and risk check over CLI, MCP and HTTP. |
+| [Agent Work Tickets](https://github.com/ArcturionTechnologies/agent-work-tickets) | File-backed work tickets for teams of AI agents: leases, review tiers, approvals that stay with a person. |
+| [ArcturionMuse](https://github.com/ArcturionTechnologies/arcturion-muse) | Dream mode for AI agents: far-but-related note pairings and hunches from your own notes. |
+| [Agent Creative Practice](https://github.com/ArcturionTechnologies/agent-creative-practice) | A local evidence registry and review gallery for agent-made creative work. |
+
+## 🧰 Free and open source
+
+The repositories below are public and MIT-licensed, and each ships with a CI workflow.
+
+### Knowledge and memory engineering
 
 | Build | Problem | Architecture / approach | Stack |
 | --- | --- | --- | --- |
@@ -13,7 +42,7 @@ Arcturion Technologies publishes the engineering behind a multi-agent working sy
 | [Arcturion Memory](https://github.com/ArcturionTechnologies/arcturion-memory) | Markdown agent memory drifts: undated notes, duplicates, index hubs pointing at renamed files. | Five command-line tools to audit metadata, find duplicate notes, health-check, rebuild indexes and search past notes. | Python (standard library; optional embeddings for dedupe) |
 | [Wikilink Tools](https://github.com/ArcturionTechnologies/arcturion-wikilink-tools) | References inside a note vault are not navigable, and folder indexes go stale. | Converts backtick-wrapped Markdown paths into wikilinks when the target exists, and maintains managed folder and section indexes. Preview by default; writes only with `--apply`. | Python |
 
-## AI and agent systems
+### AI and agent systems
 
 | Build | Problem | Architecture / approach | Stack |
 | --- | --- | --- | --- |
@@ -26,28 +55,26 @@ Arcturion Technologies publishes the engineering behind a multi-agent working sy
 | [Arcturion Skill Sync](https://github.com/ArcturionTechnologies/arcturion-skill-sync) | The same skill folder has to exist in several agent tools. | Links skill folders into Claude Code, Codex and Hermes from one JSON manifest, validates each `SKILL.md` first, and tracks the links it manages. | Python, PyYAML |
 | [Arcturion Reach](https://github.com/ArcturionTechnologies/arcturion-reach) | Passing a message into a running agent session mid-turn. | A local file-based mailbox: a command queues a record, and a cooperating hook can pick it up and return it as context to its host. | Python (standard library) |
 
-## Native apps
+### Native apps
 
 | Build | Problem | Architecture / approach | Stack |
 | --- | --- | --- | --- |
 | [Arcturion Images](https://github.com/ArcturionTechnologies/arcturion-images) | Local media libraries are hard to catalog and organize programmatically. | A Swift library (`ImagesCore`) for catalog storage, imports, metadata, search and organization, a JSON-lines CLI with explicit business/personal capacity and write authorization, and SwiftUI app source. Source release; not a signed or notarized app. | Swift 6, SwiftUI, SQLite, Apple frameworks |
 
-## Tooling and automation
+### Tooling and automation
 
 | Build | Problem | Architecture / approach | Stack |
 | --- | --- | --- | --- |
 | [Arcturion Research](https://github.com/ArcturionTechnologies/arcturion-research) | One research question often needs several sources, and results overlap. | Classifies the query's intent, runs that intent's sources cheapest-first, stops when results are sufficient, deduplicates and returns one ranked list with a per-source status report. 25 source adapters. | Python, requests |
 | [Arcturion Workflows](https://github.com/ArcturionTechnologies/arcturion-workflows) | n8n workflows built by clicking cannot be reviewed or reproduced. | Describes a workflow in JSON, builds it locally, and creates or updates it in n8n by name so repeated runs do not duplicate it. `deploy` plans unless `--apply` is passed. | Python, n8n API |
-| [Arcturion Web Monitor](https://github.com/ArcturionTechnologies/arcturion-web-monitor) | Uptime checks are noisy when they report every run. | Checks pages listed in one JSON file, compares with the last run, and reports only state changes, plus an optional daily digest and accepted-problem suppression. | Python (standard library) |
-| [Arcturion Document Integrity](https://github.com/ArcturionTechnologies/arcturion-document-integrity) | A filled PDF can be valid and still contain the wrong values. | Reads the saved AcroForm, compares it with an explicit field map and fill plan, and reports differences; an optional stop hook can run the check before an agent session ends. | Python, PDF forms |
 | [Arcturion Gate](https://github.com/ArcturionTechnologies/arcturion-gate) | Agents need to use credentials without holding the stored values. | A local encrypted store whose brokered tools let an agent request credential use by reference. **Early project; not independently security audited.** | Python, macOS |
 
 **Folder architecture, second brains, workflows and surfaces:** see the [architecture showcase](https://github.com/ArcturionTechnologies/constellation-architecture/blob/main/docs/folder-architecture.md) and the public [Constellation Architecture](https://github.com/ArcturionTechnologies/constellation-architecture) tour.
 
 ## Related work
 
-Model routing with thermal gating, Claude Code hooks and plugins, and native MCP servers are published on the Founder's personal profile: [github.com/Robert-ArcturionTech](https://github.com/Robert-ArcturionTech).
+Claude Code hooks and plugins and native MCP servers are published on the Founder's personal profile: [github.com/Robert-ArcturionTech](https://github.com/Robert-ArcturionTech).
 
 Engineering notes on the design behind these projects: [engineering field notes](https://github.com/ArcturionTechnologies/.github/tree/main/docs/engineering) · [how the parts connect](https://github.com/ArcturionTechnologies/.github/blob/main/docs/architecture.md) · [evidence and its limits](https://github.com/ArcturionTechnologies/.github/blob/main/docs/evidence.md).
 
-[Website](https://arcturiongroup.com) · [Founder: Robert Lingoes](https://github.com/Robert-ArcturionTech) · [Contribution guide](https://github.com/ArcturionTechnologies/.github/blob/main/docs/contributing.md)
+[Shop](https://arcturiontech.gumroad.com) · [Founder: Robert Lingoes](https://github.com/Robert-ArcturionTech) · [Contribution guide](https://github.com/ArcturionTechnologies/.github/blob/main/docs/contributing.md)
