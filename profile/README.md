@@ -1,6 +1,4 @@
-# Arcturion Technologies
-
-**Field manuals, builder's kits and open-source tools for people who work with AI agents.**
+<p align="center"><a href="https://arcturiongroup.com/technologies"><img src="https://raw.githubusercontent.com/ArcturionTechnologies/.github/main/assets/banner.svg" alt="Arcturion Technologies · Field manuals, builder’s kits and open-source tools for people who work with AI agents." width="100%"></a></p>
 
 <p>
 <a href="https://arcturiontech.gumroad.com"><img src="https://img.shields.io/badge/Shop-arcturiontech.gumroad.com-A8C0CC?style=flat-square&labelColor=1B1F23" alt="Shop on Gumroad"></a>
@@ -11,7 +9,9 @@ Everything here comes out of a working multi-agent system that is in daily use: 
 
 See how it all fits together on [arcturiongroup.com](https://arcturiongroup.com/technologies), including a [live picture of the Brain](https://arcturiongroup.com/brain).
 
-## 🛒 In the store
+<p align="center"><a href="https://arcturiongroup.com/brain"><img src="https://raw.githubusercontent.com/ArcturionTechnologies/.github/main/assets/brain-graph.webp" alt="The Brain’s knowledge graph: silver points joined by fine lines on graphite, names and contents hidden" width="100%"></a></p>
+
+<h3><img src="https://raw.githubusercontent.com/ArcturionTechnologies/.github/main/assets/h-store.svg" alt="In the store" width="100%"></h3>
 
 | Product | What it is | Price |
 | :-- | :-- | :-- |
@@ -20,7 +20,7 @@ See how it all fits together on [arcturiongroup.com](https://arcturiongroup.com/
 | [Structure of an Agentic Folder](https://arcturiontech.gumroad.com/l/structure-of-an-agentic-folder) | Field manual: build a department folder another session can pick up. | $11 |
 | [AI Agent Evaluation Starter Kit](https://arcturiontech.gumroad.com/l/ai-agent-evaluation-starter-kit) | Find the check an answer failed and record it. | $39 |
 
-## 🔜 Coming to the store
+<h3><img src="https://raw.githubusercontent.com/ArcturionTechnologies/.github/main/assets/h-soon.svg" alt="Coming to the store" width="100%"></h3>
 
 Built and tested; store listings are being finished. Each link goes to the product's showcase page.
 
@@ -31,7 +31,7 @@ Built and tested; store listings are being finished. Each link goes to the produ
 | [ArcturionMuse](https://github.com/ArcturionTechnologies/arcturion-muse) | Dream mode for AI agents: far-but-related note pairings and hunches from your own notes. |
 | [Agent Creative Practice](https://github.com/ArcturionTechnologies/agent-creative-practice) | A local evidence registry and review gallery for agent-made creative work. |
 
-## 🧰 Free and open source
+<h3><img src="https://raw.githubusercontent.com/ArcturionTechnologies/.github/main/assets/h-open.svg" alt="Free and open source" width="100%"></h3>
 
 The repositories below are public and MIT-licensed, and each ships with a CI workflow.
 
@@ -73,7 +73,7 @@ The repositories below are public and MIT-licensed, and each ships with a CI wor
 
 **Folder architecture, second brains, workflows and surfaces:** see the [architecture showcase](https://github.com/ArcturionTechnologies/constellation-architecture/blob/main/docs/folder-architecture.md) and the public [Constellation Architecture](https://github.com/ArcturionTechnologies/constellation-architecture) tour.
 
-## Related work
+<h3><img src="https://raw.githubusercontent.com/ArcturionTechnologies/.github/main/assets/h-related.svg" alt="Related work" width="100%"></h3>
 
 Claude Code hooks and plugins and native MCP servers are published on the Founder's personal profile: [github.com/Robert-ArcturionTech](https://github.com/Robert-ArcturionTech).
 
