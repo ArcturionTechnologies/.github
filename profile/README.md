@@ -9,6 +9,8 @@
 
 Everything here comes out of a working multi-agent system that is in daily use: a knowledge graph that gives agents source-linked context, a file-first architecture for organizing many agents, a shared work-ticket queue, and tools that check agent behavior and keep instructions consistent. Requirements, architecture and review are human-directed; implementation is AI-assisted.
 
+See how it all fits together on [arcturiongroup.com](https://arcturiongroup.com/technologies), including a [live picture of the Brain](https://arcturiongroup.com/brain).
+
 ## 🛒 In the store
 
 | Product | What it is | Price |
